@@ -14,7 +14,9 @@ Bu sayfa, **Anycubic Kobra S1** yazıcılar için hazırlanan Türkçe arayüz p
 ### 1. Dosyaları İndirin
 1. **[AtnNaz/KobraS1-Turkish-Languange-Pack](https://github.com/AtnNaz/KobraS1-Turkish-Languange-Pack)** sayfasından yeşil **Code → Download ZIP** ile dosyayı indirip bir klasöre çıkarın.
 2. Bu depodaki **`build_swu_win.py`** dosyasını indirip çıkardığınız klasörün içindeki **`tools`** klasörüne kopyalayın.
-3. Yazıcınızdaki sürümle **birebir aynı** olan orijinal Anycubic yazılım dosyasını (`KS1_2.7.2.7.swu`) indirin, adını **`stok.swu`** yapın ve ana klasörün içine (yanında `tools`, `app`, `translations` klasörleri olan yere) koyun.
+3. Orijinal Anycubic yazılım dosyasını **[Anycubic Kobra Firmware Mirror (rinkhals.firmwareforge.org)](https://rinkhals.firmwareforge.org)** adresinden indirin:
+   * **ÖNEMLİ — Sürümü doğru seçin:** Sitedeki listeden en üsttekini değil, **yazıcınızda yüklü olan sürümle birebir aynı** olan dosyayı indirin. (Bu rehber **`2.7.2.7`** için test edildiği için listedeki 2. sıradaki **`KS1_2.7.2.7.swu`** dosyasını indiriyoruz.)
+   * İndirdiğiniz dosyanın adını **`stok.swu`** yapın ve ana klasörün içine (yanında `tools`, `app`, `translations` klasörleri olan yere) koyun.
 
 ### 2. Kurulum Dosyasını Bilgisayarda Üretin
 Ana klasörün içinde boş bir yere sağ tıklayıp **Terminalde Aç** (PowerShell) deyin ve şu 3 komutu sırayla çalıştırın:
@@ -34,7 +36,7 @@ python tools/build_swu_win.py
 * Son komut saniyeler içinde biter ve ekranda 3 tane `OK -> ...` satırı gösterir. Oluşan **`dist`** klasöründe 3 dosya bulunur:
   * **`turkish-ui-stock-ks1.swu`** → Orijinal yazılımlı (Rinkhals **olmayan**) yazıcılar için kullanacağınız dosya.
   * **`turkish-ui-stock-revert-ks1.swu`** → İleride eski dile dönmek isterseniz kullanacağınız geri alma yedeği (bilgisayarınızda saklayın).
-  * **`app-turkish-ui-ks1.swu`** → Yalnızca Rinkhals kurulu yazıcılar içindir.
+  * **`app-turkish-ui-ks1.swu`** → Yalnızca Rinkhals kurulu yazıcılar içindir *(cihaz üzerinde test edilmemiştir)*.
 
 ### 3. USB Belleğe Doğru Şekilde Atın
 1. **FAT32** dosya sistemli bir USB bellek kullanın. *(İçinde başka dosyalarınız varsa biçimlendirme yapmayın; yalnızca sağ tık → Özellikler → Genel sekmesinden FAT32 yazdığını kontrol edin.)*
